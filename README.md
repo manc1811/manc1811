@@ -4,15 +4,15 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=manc1811&label=Profile%20views&color=0e75b6&style=flat" alt="manc1811" /> </p>
 
-- 🔭 I’m currently working on **myself**
+- 🔭 I’m currently working as a **AI Engineer** at **Otsuka Shokai, Tokyo, Japan**
 
-- 🌱 I’m currently learning **MLOps**
+- 🌱 I’m currently learning **LLM systems design and MoE models**
 
-- 📝 I used to write articles on [https://www.marktechpost.com/author/mansirawat/](https://www.marktechpost.com/author/mansirawat/)
+- 📝 I write tech articles on [https://www.marktechpost.com/author/mansirawat/](https://www.marktechpost.com/author/mansirawat/)
 
-- 💬 Ask me about **AI**
+- 💬 Ask me about **AI and Travel**
 
-- 📫 How to reach me **mansi.rawat.1800@gmail.com**
+- 📫 How to reach me **officialmansi12@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
